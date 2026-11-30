@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "today": {
     "parcels_scanned": 920439,
     "preforeclosure_notices": 498,
@@ -9,18 +9,10 @@
     "skip_traces": 0,
     "leads_pushed_fub": 0
   },
-  "yesterday": {
-    "parcels_scanned": 920439,
-    "preforeclosure_notices": 498,
-    "preforeclosure_matches": 362,
-    "leads_scored": 213594,
-    "leads_qualified": 306,
-    "skip_traces": 0,
-    "leads_pushed_fub": 0
-  },
-  "last_run_iso": "2026-11-28T18:45:50Z",
-  "last_run_type": "daily_pull",
-  "last_run_finished_iso": "2026-11-28T18:45:49Z",
+  "yesterday": {},
+  "last_run_iso": "2026-11-30T23:59:40Z",
+  "last_run_type": "weekly_pull",
+  "last_run_finished_iso": "2026-11-30T23:59:39Z",
   "dry_run": false,
-  "yesterday_date": "2026-11-27"
+  "yesterday_date": "2026-11-29"
 }
