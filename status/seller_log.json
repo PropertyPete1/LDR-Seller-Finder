@@ -1,5 +1,71 @@
 [
   {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "traced",
+    "stage": "skiptrace",
+    "detail": "0 skip-traces, 0 matched"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "scored",
+    "stage": "scoring",
+    "detail": "213594 leads scored, 306 qualified"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "scanned",
+    "stage": "parcels",
+    "detail": "253488 parcels scanned, 35793 absentee",
+    "county": "travis"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "scanned",
+    "stage": "parcels",
+    "detail": "82353 parcels scanned, 29643 absentee",
+    "county": "comal"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "scanned",
+    "stage": "parcels",
+    "detail": "584598 parcels scanned, 149017 absentee",
+    "county": "bexar"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "pushed",
+    "stage": "fub_push",
+    "detail": "0 leads pushed to FUB"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "matched",
+    "stage": "preforeclosure",
+    "detail": "0 pre-foreclosure matches from 0 notices",
+    "county": "travis"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "matched",
+    "stage": "preforeclosure",
+    "detail": "0 pre-foreclosure matches from 0 notices",
+    "county": "comal"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "matched",
+    "stage": "preforeclosure",
+    "detail": "362 pre-foreclosure matches from 498 notices",
+    "county": "bexar"
+  },
+  {
+    "ts": "2026-12-03T13:14:29Z",
+    "type": "failed",
+    "stage": "run",
+    "detail": "daily_pull finished with failed stage(s): skiptrace-all-errors"
+  },
+  {
     "ts": "2026-12-02T08:38:28Z",
     "type": "traced",
     "stage": "skiptrace",
@@ -592,71 +658,5 @@
     "stage": "preforeclosure",
     "detail": "pre-foreclosure failed: all 2 foreclosure feed(s) for bexar failed (see preceding errors) \u2014 treating as UNKNOWN, not as zero notices",
     "county": "bexar"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "traced",
-    "stage": "skiptrace",
-    "detail": "0 skip-traces, 0 matched"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "scored",
-    "stage": "scoring",
-    "detail": "213594 leads scored, 306 qualified"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "scanned",
-    "stage": "parcels",
-    "detail": "253488 parcels scanned, 35793 absentee",
-    "county": "travis"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "scanned",
-    "stage": "parcels",
-    "detail": "82353 parcels scanned, 29643 absentee",
-    "county": "comal"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "scanned",
-    "stage": "parcels",
-    "detail": "584598 parcels scanned, 149017 absentee",
-    "county": "bexar"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "pushed",
-    "stage": "fub_push",
-    "detail": "0 leads pushed to FUB"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "matched",
-    "stage": "preforeclosure",
-    "detail": "0 pre-foreclosure matches from 0 notices",
-    "county": "travis"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "matched",
-    "stage": "preforeclosure",
-    "detail": "0 pre-foreclosure matches from 0 notices",
-    "county": "comal"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "matched",
-    "stage": "preforeclosure",
-    "detail": "362 pre-foreclosure matches from 498 notices",
-    "county": "bexar"
-  },
-  {
-    "ts": "2026-11-20T19:03:00Z",
-    "type": "failed",
-    "stage": "run",
-    "detail": "daily_pull finished with failed stage(s): skiptrace-all-errors"
   }
 ]
